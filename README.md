@@ -14,8 +14,6 @@ Software and AI engineer in Saudi Arabia, from circuits to production systems: c
 | Project | What it does |
 | --- | --- |
 | [CircuitVision](https://jawadk.me/work/circuitvision/) | Turns a photo of a circuit, even a hand-drawn one, into a SPICE simulation. [Demo](https://circuitvision.jawadk.me) |
-| [Misbar](https://jawadk.me/work/misbar/) | Finds defects in solar panels on the production line (YOLOv8 on EL and IR images). |
-| [Nadhir](https://jawadk.me/work/nadhir/) | A Gemini app that sorts Arabic court cases into the right class. |
 | [WhatsRecall](https://jawadk.me/work/whatsrecall/) | A self-hosted WhatsApp archive that keeps edited and deleted messages. [Repo](https://github.com/JKc66/whats_recall) |
 | [Agent skills](https://jawadk.me/work/agent-skills/) | Skills that teach coding agents Arabic and right-to-left UI, and custom icons. |
 
